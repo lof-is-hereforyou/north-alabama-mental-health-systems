@@ -79,6 +79,17 @@ The local system is younger than it looks. Its institutions date from the 1960s,
 |Spring 2026|WellStone opens a clinic in the city of Madison; Huntsville Hospital buys Crestwood [48] [49]|
 |July–September 2026|The federal grants for outpatient commitment and the clinic model reach the end of their periods [37] [39]|
 
+<!-- section: guide-changes-since-october-2026 -->
+## What has changed since October 2026
+
+The report was checked against its sources on 4 October 2026. This section lists later events that affect it, as of 30 December 2026. Sentences that became wrong have been corrected; other figures keep the dates printed with them. <!-- framing --> <!-- b: B0284 -->
+
+- **Crisis residential beds in Huntsville.** On 22 October 2026 the Huntsville City Council voted 3–2 to give WellStone up to $3 million of opioid settlement money for a 16-bed crisis residential unit [410] [411]. Payments are limited to $1 million a year starting in fiscal year 2028 [411]. The whole project is put at $16 million [410]. No site or opening date was given [411]. <!-- b: B0285 -->
+
+- **Demand figures given with the vote.** WellStone's crisis center served 2,411 adults over the last year [410]. Huntsville Hospital averages 90 behavioral health admissions a month through its emergency department, and the Madison County jail averages 30 urgent mental health follow-up admissions a month [411]. <!-- b: B0286 -->
+
+- **State government.** Governor-elect Tommy Tuberville, who takes office on 18 January 2027, announced a plan to bring the Alabama Medicaid Agency and the departments of Mental Health, Public Health and Human Resources into one department [408]. The announcement did not say whether the Legislature must approve the plan [409]. <!-- b: B0287 -->
+
 <!-- section: guide-in-brief -->
 ## What the evidence shows, in brief
 
@@ -88,7 +99,7 @@ The local system is younger than it looks. Its institutions date from the 1960s,
 
 3. **Crisis care was built in four years.** Mobile crisis teams, an adult crisis center that reports over 150 admissions a month and a pediatric crisis unit all date from 2020 or later, alongside a 988 call center [31] [33] [1] [43] [4]. <!-- b: B0020 -->
 
-4. **The pressure moved downstream.** What WellStone's plan and the probate court now ask for is stabilization for committed adults, group homes and supervised housing; a probate court official put the wait for a group home at 100 days or more in May 2025 [1] [51]. <!-- b: B0021 -->
+4. **The pressure moved downstream.** What WellStone's plan and the probate court now ask for is stabilization for committed adults, group homes and supervised housing; a probate court official put the wait for a group home at 100 days or more in May 2025 [1] [51]. In October 2026 the Huntsville City Council approved up to $3 million toward a 16-bed crisis residential unit; no opening date was given [410] [411]. <!-- b: B0021 -->
 
 5. **Cullman carries the heavier burden with fewer services.** Its suicide rate is 20.7 per 100,000 against Madison's 15.3; its hospital has no inpatient psychiatric unit, and no drop-in center or NAMI affiliate is listed there [52] [53] [54] [55]. <!-- b: B0022 -->
 
@@ -96,7 +107,7 @@ The local system is younger than it looks. Its institutions date from the 1960s,
 
 7. **The clinic payment model pays for Medicaid patients only.** The state requires a certified clinic to serve everyone and pays its daily rate only for Medicaid enrollees. In Madison County 18% of residents were eligible for Medicaid at some point in FY2024 [373] [57] [58]. <!-- b: B0024 -->
 
-8. **Supportive housing fell as homelessness rose.** The Huntsville continuum counted 549 homeless people in 2022 and 718 in 2025, while its permanent supportive housing went from 334 beds to 190 [59] [60] [61]. <!-- b: B0025 -->
+8. **Supportive housing fell as homelessness rose.** The Huntsville continuum counted 549 homeless people in 2022 and 718 in 2025, while its permanent supportive housing went from 334 beds to 190 [59] [60] [61]. Of the 334 beds, 268 were in a veterans' voucher project [316], and part of the drop may come from how those vouchers were listed, which could not be confirmed. <!-- b: B0025 -->
 
 9. **Diversion is the purpose, and no count of it was found.** No count has been published of people diverted from jail or the emergency room by the crisis center or the police co-responders [62] [63]. <!-- b: B0026 -->
 
@@ -227,7 +238,7 @@ WellStone's own annual report for FY2021 is the only place found where it has br
 
 Federal grants are the exception, because the federal government publishes them. The Department of Health and Human Services' grants database shows three awards to WellStone between fiscal years 2021 and 2025, totaling $9,575,938 [96]. A two-year community mental health center grant awarded in 2021 at $4,288,700 was later reduced to $2,502,021 [97]. A four-year grant to implement the CCBHC model, with a project period ending 29 September 2026, brought $3,974,261 in four installments [39]. The third award, $3,099,656 over four years to July 2026, paid for the assisted outpatient treatment program with the Madison County Probate Court and Huntsville Hospital as named partners [37]. On their stated project periods all three had ended by the date of this report, and nothing in the public record says what replaces them. <!-- synthesis --> <!-- b: B0061 -->
 
-WellStone reports providing nearly $3.4 million in uncompensated care in fiscal year 2025; its FY2021 report gave $3.5 million [48] [95]. <!-- b: B0062 -->
+WellStone reports providing nearly $3.4 million in uncompensated care in fiscal year 2025; its FY2021 report gave $3.5 million [48] [95]. A news report in October 2026 gave $5.8 million across all its services, without naming the year [410]. <!-- b: B0062 -->
 
 <!-- section: d2-local-public-money -->
 ### Local public money
@@ -317,7 +328,7 @@ The region lost its state hospital a decade ago. Officials announced on 13 Janua
 
 What remains is hospital-based and thinly documented. Huntsville Hospital describes inpatient units for adults and seniors, reached through medical clearance and an assessment in its emergency department, and publishes no bed count [124]. Its parent system's audited statements identify psychiatric beds in only one place: Decatur Morgan West, in the next county, licensed for 64 [125]. Unity Psychiatric Care in Huntsville has 20 beds for people 55 and older [126]. The hospital association's listing for Crestwood shows no psychiatric service, and its listing for Cullman Regional shows outpatient psychiatry only [127] [53]. Cullman County, in other words, has no inpatient psychiatric unit; its hospital has a dedicated behavioral health area in the emergency room, opened in 2022 [128]. A television report in May 2025 said sixty mental health beds are in Madison County and serve patients from across north Alabama, without saying which beds it counted [51]. The state's health planning rule places Madison, Morgan and Cullman in a ten-county North Region for psychiatric bed need and prints no inventory by facility [129]. <!-- b: B0085 -->
 
-This is where the pressure now sits. WellStone's plan names crisis stabilization for adults under civil commitment as its first priority for expansion [1]. The probate court's director of mental health programs said in May 2025 that the wait for a group home is at least 100 days and that she wanted more beds for stabilization and a step toward group homes [51]. When the state spent opioid settlement money on civil commitment and crisis residential beds, none went to Madison or Cullman [45]. <!-- b: B0086 -->
+This is where the pressure now sits. WellStone's plan names crisis stabilization for adults under civil commitment as its first priority for expansion [1]. The probate court's director of mental health programs said in May 2025 that the wait for a group home is at least 100 days and that she wanted more beds for stabilization and a step toward group homes [51]. When the state spent opioid settlement money on civil commitment and crisis residential beds, none went to Madison or Cullman [45]. Huntsville's own settlement money is now committed to such beds: the City Council approved up to $3 million in October 2026 toward a 16-bed unit, with no opening date given [410] [411]. <!-- b: B0086 -->
 
 <!-- section: d3-substance-use-treatment -->
 ### Substance use treatment
@@ -361,7 +372,7 @@ Madison County's 34,400 veterans and the workforce of Redstone Arsenal have a pa
 
 - **The pressure has moved downstream.** Access to a first appointment improved and crisis admissions more than tripled, while the things WellStone's plan and the probate court both ask for are what follows a crisis: stabilization beds for committed adults, group homes and supervised housing [50] [121] [1] [51]. <!-- synthesis --> <!-- b: B0093 -->
 
-- **Cullman has the first half of a continuum.** It has a clinic, mobile crisis teams and an emergency room area; its hospital has no inpatient psychiatric unit, and the Department lists no drop-in center or peer recovery organization location there [145] [53] [54] [137]. <!-- synthesis --> <!-- b: B0094 -->
+- **Cullman has the first half of a continuum.** It has a clinic, mobile crisis teams and an emergency room area, and WellStone lists an acute care unit (Reid House), a group home and semi-independent housing there [412]; its hospital has no inpatient psychiatric unit, and the Department lists no drop-in center or peer recovery organization location there [145] [53] [54] [137]. <!-- synthesis --> <!-- b: B0094 -->
 
 - **Volume is reported; results are not.** Counts exist for the crisis center, the pediatric unit and the call center. Length of stay, where people came from, where they went next and whether they came back do not [62]. <!-- synthesis --> <!-- b: B0095 -->
 
@@ -449,7 +460,7 @@ This section covers the physical and technical base of the local system: the bui
 
 The region's crisis buildings stand together on South Memorial Parkway in Huntsville. The Department lists WellStone Emergency Services and WellStone Pediatric Crisis Care at one address, 4020 Memorial Parkway SW, and WellStone's Huntsville outpatient clinic is next door at 4040 [3] [5]. The adult center is a 25,000-square-foot building; the pediatric unit beside it is 12,000 square feet with 24 beds, and can hold a child for up to 14 days [88] [91] [167]. WellStone's website names eight service locations in all, including a Madison campus, the Nova Center for children, the River Crossing detox unit and a recovery center, though the pages that would give their addresses did not open [168]. <!-- b: B0115 -->
 
-WellStone's Cullman campus is at 1909 Commerce Avenue NW. It was renovated and enlarged by about 3,000 square feet in April 2024, and it houses the county's mobile crisis teams, outreach and primary care [41] [145]. There is no crisis facility in the county. WellStone's chief operating officer said as much at a town hall in October 2024: Cullman has crisis response teams and no local crisis center, so a resident who needs one goes to Huntsville [169]. <!-- b: B0116 -->
+WellStone's Cullman campus is at 1909 Commerce Avenue NW. It was renovated and enlarged by about 3,000 square feet in April 2024, and it houses the county's mobile crisis teams, outreach and primary care [41] [145]. The county has no walk-in crisis center. WellStone lists an acute care unit in Cullman, Reid House, for people who need acute or involuntary care, with typical stays of 14 to 45 days; its page gives no bed count, and whether the unit is open now was not confirmed [412]. WellStone's chief operating officer said at a town hall in October 2024 that Cullman has crisis response teams and no local crisis center, so a resident who needs one goes to Huntsville [169]. <!-- b: B0116 -->
 
 Hospital capacity is large in total and small for psychiatry. Huntsville Hospital has 881 authorized beds and state approval, granted in November 2024, for a $150 million tower that will take it to 931 [170] [171]. Cullman Regional became a 175-bed hospital in January 2024 after a $30 million expansion, and employs a psychiatrist in an outpatient clinic with counselors there and in the emergency room [172] [84]. The health system that owns Huntsville Hospital describes Decatur Morgan West, in Morgan County, as north Alabama's only behavioral health hospital, with 64 licensed beds used mainly for children and adolescents [151]. Domain 3 sets out what is known about psychiatric beds; the short answer is that no public source read gives a full count by facility. <!-- b: B0117 -->
 
@@ -923,7 +934,7 @@ Community organizations carry much of the non-clinical load. In Madison County t
 
 - **Two counties, two homelessness systems.** WellStone's clients in Cullman fall under a 37-county continuum with no county count and no supportive housing project in its inventory [312] [323]. <!-- synthesis --> <!-- b: B0237 -->
 
-- **Supportive housing fell by more than two-fifths in three years** in the Huntsville continuum while the count of homeless people rose by almost a third [61] [60] [59]. <!-- synthesis --> <!-- b: B0238 -->
+- **Supportive housing fell by more than two-fifths in three years** in the Huntsville continuum while the count of homeless people rose by almost a third [61] [60] [59]. Part of the fall may come from how veterans' vouchers were listed; this should be checked with the continuum before the figure is used in a request. <!-- synthesis --> <!-- b: B0238 -->
 
 - **The mental illness figures in the homelessness count cannot be trusted as a series** [313]. <!-- synthesis --> <!-- b: B0239 -->
 
@@ -1059,7 +1070,7 @@ The statewide report draws a map of how its twelve parts depend on one another. 
 |Financing (2)|Service continuum (3)|Federal grants funded assisted outpatient treatment from 2022 and a clinic grant whose abstract committed WellStone to round-the-clock mobile crisis teams; their periods ended in 2026 [39] [37]|
 |Workforce (4)|Service continuum (3); Children (9)|A 24-bed pediatric unit opened able to staff six beds [56]|
 |Service continuum (3)|Justice (10)|The crisis beds were meant to divert people from jail; the state's evaluation publishes no per-center count of diversion [88] [62]|
-|Housing (11)|Service continuum (3); Justice (10)|Supportive housing beds fell from 334 in 2022 to 190 in 2025; WellStone names housing twice among its unmet needs [61] [1]|
+|Housing (11)|Service continuum (3); Justice (10)|Listed supportive housing beds fell from 334 in 2022 to 190 in 2025, partly perhaps because of how veterans' vouchers were counted; WellStone names housing twice among its unmet needs [61] [1]|
 |Service continuum (3)|Housing (11)|The center asks for stabilization beds and supervised housing; a probate court official asked for more stabilization beds and a step into group homes [1] [51]|
 |Infrastructure (5)|Equity (7)|Cullman's transit ends at 2:30 p.m.; the crisis center is in Huntsville [192]|
 |Governance (1)|Equity (7); the ring (13)|The board is appointed by governments in two counties; its crisis center's catchment is fifteen [1] [3]|
@@ -1069,7 +1080,7 @@ The statewide report draws a map of how its twelve parts depend on one another. 
 
 <!-- figure: fig-systems-graph -->
 
-**Reading the map.** Three links carry most of the weight. The first runs from payers to services: the new clinic model improved access to a first appointment and pays only for Medicaid patients, in Madison County, where 18% of residents were eligible for Medicaid at some point in FY2024 [50] [57] [58]. The second runs from housing to everything else: supportive housing has fallen and a court official put the wait for a group home at 100 days or more, and the likely result is that people stay longer in crisis beds, hospital beds and jail [61] [51]. The third runs from data to all the rest. Almost every judgment in this report about whether a program works rests on a launch date and a volume figure, because that is all the public record read for this report holds. <!-- synthesis --> <!-- b: B0274 -->
+**Reading the map.** Three links carry most of the weight. The first runs from payers to services: the new clinic model improved access to a first appointment and pays only for Medicaid patients, in Madison County, where 18% of residents were eligible for Medicaid at some point in FY2024 [50] [57] [58]. The second runs from housing to everything else: the number of supportive housing beds on the federal list has fallen and a court official put the wait for a group home at 100 days or more, and the likely result is that people stay longer in crisis beds, hospital beds and jail [61] [51]. The third runs from data to all the rest. Almost every judgment in this report about whether a program works rests on a launch date and a volume figure, because that is all the public record read for this report holds. <!-- synthesis --> <!-- b: B0274 -->
 
 <!-- section: actors-by-sector -->
 ## The System of Systems: Actors by Sector

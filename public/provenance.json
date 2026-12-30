@@ -3,18 +3,18 @@
   "mode": "topic",
   "as_of": "2026-10-04",
   "report_version": "v261004.1",
-  "words": 20734,
-  "sections": 126,
+  "words": 21086,
+  "sections": 127,
   "blocks": {
-    "total": 283,
+    "total": 287,
     "by_kind": {
-      "li": 61,
+      "li": 64,
       "list": 3,
-      "p": 205,
+      "p": 206,
       "table": 14
     },
-    "cited": 252,
-    "framing": 33,
+    "cited": 255,
+    "framing": 34,
     "synthesis": 59,
     "uncited": 0
   },
@@ -43,29 +43,29 @@
     }
   },
   "references": {
-    "total": 407,
-    "with_summary": 407,
+    "total": 412,
+    "with_summary": 412,
     "by_tier": {
       "background": 22,
-      "current": 373,
+      "current": 378,
       "seminal": 12
     },
     "by_read": {
       "full": 336,
       "not-read": 1,
-      "partial": 70
+      "partial": 75
     },
     "by_doc_type": {
       "court-record": 1,
       "official-data": 61,
-      "org-page": 177,
+      "org-page": 178,
       "other": 1,
-      "press": 92,
+      "press": 96,
       "primary-document": 69,
       "statute": 6
     },
     "undated": 180,
-    "cited_in_body": 405,
+    "cited_in_body": 410,
     "ledger_only": [],
     "maps_glossary_primers_only": [
       406,
@@ -73,36 +73,37 @@
     ]
   },
   "ledger": {
-    "entries": 1497,
+    "entries": 1511,
     "by_status": {
       "absence": 180,
       "analysis": 234,
       "self": 105,
-      "verified": 978
+      "verified": 992
     },
     "by_kind": {
       "absence": 191,
       "analysis": 197,
       "description": 360,
-      "event": 125,
-      "figure": 394,
+      "event": 129,
+      "figure": 401,
       "role": 81,
       "self": 110,
-      "status": 39
+      "status": 42
     },
     "by_pass": {
       "consistency pass after the glossary and primers were written": 14,
       "consistency pass after the open-items reconciliation": 22,
+      "December 2026 update": 14,
       "first check": 607,
       "second check": 553,
       "settled after the third check": 5,
       "third check": 296
     },
-    "anchored": 1497,
+    "anchored": 1511,
     "unanchored": 0,
     "unanchored_by_design": 0,
     "anchor_errors": 0,
-    "sources": 1554
+    "sources": 1570
   },
   "open_items": {
     "total": 129,
@@ -213,6 +214,6 @@
     "fan_out_edges": 11,
     "headline_indicators": 27
   },
-  "search_documents": 1315,
+  "search_documents": 1324,
   "build_errors": 0
 }

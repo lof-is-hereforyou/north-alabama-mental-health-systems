@@ -1814,6 +1814,19 @@
   note: An official's spoken estimate, and now written as one.
   checked: '2026-10-04'
   pass: second check
+- id: B0021.d
+  block: B0021
+  section: guide-in-brief
+  kind: event
+  status: verified
+  quote: approved up to $3 million toward a 16-bed crisis residential unit
+  anchor_ok: true
+  sources:
+  - n: 410
+    quote: a 16-bed, high-intensity crisis residential unit
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
 - id: B0022.a
   block: B0022
   section: guide-in-brief
@@ -2033,6 +2046,19 @@
   note: 'Year-round beds, 2022 and 2025. The series was not a steady fall: 154 in 2023 and 153 in 2024, then up to 190 in 2025.'
   checked: '2026-10-04'
   pass: first check
+- id: B0025.d
+  block: B0025
+  section: guide-in-brief
+  kind: figure
+  status: verified
+  quote: 268 were in a veterans' voucher project
+  anchor_ok: true
+  sources:
+  - n: 316
+    quote: ''
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
 - id: B0026.a
   block: B0026
   section: guide-in-brief
@@ -4497,6 +4523,19 @@
     finding: D1.F081
   checked: '2026-10-04'
   pass: first check
+- id: B0062.c
+  block: B0062
+  section: d2-wellstones-books
+  kind: figure
+  status: verified
+  quote: gave $5.8 million across all its services
+  anchor_ok: true
+  sources:
+  - n: 410
+    quote: provided $5.8 million in uncompensated care across all of its services
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
 - id: B0063.a
   block: B0063
   section: d2-local-public-money
@@ -6668,6 +6707,19 @@
   note: The fourth unit ('Integrea New CRU') has no county in the passage; that none is in Madison or Cullman rests on the researcher's claim. Round 3 money only.
   checked: '2026-10-04'
   pass: first check
+- id: B0086.e
+  block: B0086
+  section: d3-inpatient-care
+  kind: event
+  status: verified
+  quote: approved up to $3 million in October 2026 toward a 16-bed unit
+  anchor_ok: true
+  sources:
+  - n: 410
+    quote: a 16-bed, high-intensity crisis residential unit
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
 - id: B0087.a
   block: B0087
   section: d3-substance-use-treatment
@@ -7497,6 +7549,19 @@
   note: Limited to what the Department lists.
   checked: '2026-10-04'
   pass: third check
+- id: B0094.e
+  block: B0094
+  section: d3-gaps-and-opportunities
+  kind: status
+  status: verified
+  quote: WellStone lists an acute care unit (Reid House), a group home and semi-independent housing there
+  anchor_ok: true
+  sources:
+  - n: 412
+    quote: Reid House (Cullman)
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
 - id: B0095.a
   block: B0095
   section: d3-gaps-and-opportunities
@@ -8980,7 +9045,7 @@
   section: d5-facilities
   kind: status
   status: verified
-  quote: There is no crisis facility in the county.
+  quote: The county has no walk-in crisis center.
   anchor_ok: true
   sources:
   - n: 169
@@ -8988,7 +9053,7 @@
     locator: town hall, 29 October 2024
     finding: D12.F052
   note: Evidence is a statement of October 2024, which the next sentence dates.
-  checked: '2026-10-04'
+  checked: '2026-12-30'
   pass: second check
 - id: B0116.e
   block: B0116
@@ -9005,6 +9070,22 @@
   note: 'The travel clause rests on a fragment in the note: ''requiring local responders to transport victims to Huntsville''.'
   checked: '2026-10-04'
   pass: second check
+- id: B0116.f
+  block: B0116
+  section: d5-facilities
+  kind: status
+  status: verified
+  quote: WellStone lists an acute care unit in Cullman, Reid House, for people who need acute or involuntary care, with typical stays of 14 to 45 days
+  anchor_ok: true
+  sources:
+  - n: 412
+    quote: Reid House (Cullman)
+    locator: ''
+  - n: 412
+    quote: typical stays lasting 14–45 days
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
 - id: B0117.a
   block: B0117
   section: d5-facilities
@@ -21198,7 +21279,7 @@
   section: dependency-map
   kind: figure
   status: verified
-  quote: Supportive housing beds fell from 334 in 2022 to 190 in 2025; WellStone names housing twice among its unmet needs [61] [1]
+  quote: Listed supportive housing beds fell from 334 in 2022 to 190 in 2025, partly perhaps because of how veterans' vouchers were counted; WellStone names housing twice among its unmet needs [61] [1]
   anchor_ok: true
   sources:
   - n: 61
@@ -21355,7 +21436,7 @@
   section: dependency-map
   kind: figure
   status: verified
-  quote: supportive housing has fallen and a court official put the wait for a group home at 100 days or more
+  quote: the number of supportive housing beds on the federal list has fallen and a court official put the wait for a group home at 100 days or more
   anchor_ok: true
   sources:
   - n: 61
@@ -21367,7 +21448,7 @@
     locator: ''
     finding: D10.F023
   note: An official's estimate, not a published measure.
-  checked: '2026-10-04'
+  checked: '2026-12-30'
   pass: third check
 - id: B0274.f
   block: B0274
@@ -22393,3 +22474,110 @@
   note: Not checkable from this input.
   checked: '2026-10-04'
   pass: first check
+- id: B0285.a
+  block: B0285
+  section: guide-changes-since-october-2026
+  kind: event
+  status: verified
+  quote: voted 3–2 to give WellStone up to $3 million of opioid settlement money for a 16-bed crisis residential unit
+  anchor_ok: true
+  sources:
+  - n: 410
+    quote: voted 3-2 Thursday night to give $3 million to Wellstone
+    locator: ''
+  - n: 410
+    quote: a 16-bed, high-intensity crisis residential unit
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0285.b
+  block: B0285
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: verified
+  quote: limited to $1 million a year starting in fiscal year 2028
+  anchor_ok: true
+  sources:
+  - n: 411
+    quote: $1 million a year, starting in fiscal 2028
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0285.c
+  block: B0285
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: verified
+  quote: put at $16 million
+  anchor_ok: true
+  sources:
+  - n: 410
+    quote: the project totals $16 million
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0286.a
+  block: B0286
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: verified
+  quote: served 2,411 adults over the last year
+  anchor_ok: true
+  sources:
+  - n: 410
+    quote: served 2,411 adults in its crisis center over the last year
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0286.b
+  block: B0286
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: verified
+  quote: averages 90 behavioral health admissions a month through its emergency department
+  anchor_ok: true
+  sources:
+  - n: 411
+    quote: averages 90 behavioral health admissions a month through its emergency department
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0286.c
+  block: B0286
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: verified
+  quote: averages 30 urgent mental health follow-up admissions a month
+  anchor_ok: true
+  sources:
+  - n: 411
+    quote: averages 30 urgent mental health follow-up admissions a month
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0287.a
+  block: B0287
+  section: guide-changes-since-october-2026
+  kind: event
+  status: verified
+  quote: announced a plan to bring the Alabama Medicaid Agency and the departments of Mental Health, Public Health and Human Resources into one department
+  anchor_ok: true
+  sources:
+  - n: 408
+    quote: will all fall under the umbrella of the new HHS department
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0287.b
+  block: B0287
+  section: guide-changes-since-october-2026
+  kind: status
+  status: verified
+  quote: did not say whether the Legislature must approve the plan
+  anchor_ok: true
+  sources:
+  - n: 409
+    quote: whether the Legislature must approve it
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update

@@ -7273,3 +7273,78 @@
   read: partial
   accessed: '2026-10-04'
   doc_type: official-data
+- n: 408
+  tier: current
+  citation: Alabama Daily News. Tuberville to consolidate 4 agencies into new Alabama Department of Health and Human Services. 2026-12-11.
+  title: Tuberville to consolidate 4 agencies into new Alabama Department of Health and Human Services
+  publisher: Alabama Daily News
+  published: '2026-12-11'
+  url: https://aldailynews.com/tuberville-to-consolidate-4-agencies-into-new-alabama-department-of-health-and-human-services/
+  year: 2026
+  summary: News report on the governor-elect's announcement that Medicaid, Mental Health, Public Health and Human Resources would come under one department led by Dr. Darrel Weaver. It gives no effective date.
+  role_here: support
+  cited_in: []
+  verified: true
+  read: partial
+  accessed: '2026-12-30'
+  doc_type: press
+- n: 409
+  tier: current
+  citation: Speakin' Out News. Tuberville plans one agency for Medicaid, SNAP, mental health and public health. 2026-12-16.
+  title: Tuberville plans one agency for Medicaid, SNAP, mental health and public health
+  publisher: Speakin' Out News
+  published: '2026-12-16'
+  url: https://speakinoutweeklynews.net/2026/12/16/tuberville-plans-one-agency-for-medicaid-snap-mental-health-and-public-health/
+  year: 2026
+  summary: News report on the same plan. It notes that the announcement did not say whether the Legislature must approve it.
+  role_here: support
+  cited_in: []
+  verified: true
+  read: partial
+  accessed: '2026-12-30'
+  doc_type: press
+- n: 410
+  tier: current
+  citation: WAFF 48. Pushback follows $3 million Wellstone funding vote in Huntsville. 2026-10-23.
+  title: Pushback follows $3 million Wellstone funding vote in Huntsville
+  publisher: WAFF 48
+  published: '2026-10-23'
+  url: https://www.waff.com/2026/10/23/pushback-follows-3-million-wellstone-funding-vote-huntsville/
+  year: 2026
+  summary: News report on the Huntsville City Council vote to give WellStone opioid settlement money toward a 16-bed crisis residential unit. It gives the vote, the project total and WellStone figures for uncompensated care and crisis center use.
+  role_here: support
+  cited_in: []
+  verified: true
+  read: partial
+  accessed: '2026-12-30'
+  doc_type: press
+- n: 411
+  tier: current
+  citation: Huntsville News Today. Huntsville gives $3.1M in opioid money to 2 nonprofits. 2026-10-25.
+  title: Huntsville gives $3.1M in opioid money to 2 nonprofits
+  publisher: Huntsville News Today
+  published: '2026-10-25'
+  url: https://huntsvillenewstoday.com/huntsville-opioid-settlement-wellstone-crisis-beds/
+  year: 2026
+  summary: News report on the same vote, with the yearly limit on payments and figures for emergency department and jail referrals. It says no site or opening date was given.
+  role_here: support
+  cited_in: []
+  verified: true
+  read: partial
+  accessed: '2026-12-30'
+  doc_type: press
+- n: 412
+  tier: current
+  citation: WellStone. Mental Health Residential Care for Adults. page, read 2026-12-30.
+  title: Mental Health Residential Care for Adults
+  publisher: WellStone
+  published: page, read 2026-12-30
+  url: https://wellstone.com/our-services/directory/mental-health-residential-care-for-adults/
+  year: 2026
+  summary: WellStone's list of residential services for adults with their locations. It lists Reid House, group homes and semi-independent living in Cullman. It gives no bed counts and does not say how current it is.
+  role_here: support
+  cited_in: []
+  verified: true
+  read: partial
+  accessed: '2026-12-30'
+  doc_type: org-page
