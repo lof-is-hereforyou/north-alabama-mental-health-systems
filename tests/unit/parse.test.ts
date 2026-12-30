@@ -44,12 +44,12 @@ describe('review parser: sections, blocks, markers', () => {
     expect(r.errors.join('\n')).toMatch(/block has no <!-- b: … --> id/);
     expect(r.errors.join('\n')).toMatch(/heading with no <!-- section: id -->/);
   });
-  it('parses the real report: 127 sections, 287 blocks B0001–B0287, six figure slots, no uncited prose', () => {
+  it('parses the real report: 127 sections, 288 blocks B0001–B0288, six figure slots, no uncited prose', () => {
     const r = realReview();
     expect(r.errors).toEqual([]);
     expect(r.sections).toHaveLength(127);
-    expect(r.blocks).toHaveLength(287);
-    expect(r.blocks.map((b) => b.id).sort()).toEqual(Array.from({ length: 287 }, (_, i) => `B${String(i + 1).padStart(4, '0')}`));
+    expect(r.blocks).toHaveLength(288);
+    expect(r.blocks.map((b) => b.id).sort()).toEqual(Array.from({ length: 288 }, (_, i) => `B${String(i + 1).padStart(4, '0')}`));
     expect(r.figureMarkers).toHaveLength(6);
     expect(r.blocks.filter((b) => b.marker === 'synthesis')).toHaveLength(59);
     const uncited = r.blocks.filter((b) => b.kind !== 'table' && b.words >= 25 && !b.cites.length && b.marker !== 'framing');

@@ -22581,3 +22581,52 @@
     locator: ''
   checked: '2026-12-30'
   pass: December 2026 update
+- id: B0288.a
+  block: B0288
+  section: guide-changes-since-october-2026
+  kind: event
+  status: verified
+  quote: approved Alabama's request, submitted in July 2023, for a Medicaid substance use demonstration running from 1 January 2027 through 31 December 2031
+  anchor_ok: true
+  sources:
+  - n: 413
+    quote: ''
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0288.b
+  block: B0288
+  section: guide-changes-since-october-2026
+  kind: status
+  status: verified
+  quote: uninsured adults aged 21 to 64 with a substance use disorder in nine counties, including Madison and Cullman, with income up to about 20 percent of the federal poverty level
+  anchor_ok: true
+  sources:
+  - n: 413
+    quote: effectively 20 percent FPL with the disregard equal to 5 percent FPL
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0288.c
+  block: B0288
+  section: guide-changes-since-october-2026
+  kind: status
+  status: verified
+  quote: may not claim federal money for care in those facilities until its implementation plan is approved
+  anchor_ok: true
+  sources:
+  - n: 413
+    quote: may not claim FFP for services provided in IMDs
+    locator: ''
+  checked: '2026-12-30'
+  pass: December 2026 update
+- id: B0288.d
+  block: B0288
+  section: guide-changes-since-october-2026
+  kind: absence
+  status: absence
+  quote: No enrollment instructions were found as of 30 December 2026.
+  anchor_ok: true
+  sources: []
+  checked: '2026-12-30'
+  pass: December 2026 update

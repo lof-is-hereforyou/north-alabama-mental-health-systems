@@ -90,6 +90,8 @@ The report was checked against its sources on 4 October 2026. This section lists
 
 - **State government.** Governor-elect Tommy Tuberville, who takes office on 18 January 2027, announced a plan to bring the Alabama Medicaid Agency and the departments of Mental Health, Public Health and Human Resources into one department [408]. The announcement did not say whether the Legislature must approve the plan [409]. <!-- b: B0287 -->
 
+- **Medicaid coverage of substance use treatment.** On 22 December 2026 the federal government approved Alabama's request, submitted in July 2023, for a Medicaid substance use demonstration running from 1 January 2027 through 31 December 2031 [413]. It allows federal Medicaid money for short-term residential and inpatient substance use treatment in larger facilities that Medicaid could not pay for before. It also creates a pilot for uninsured adults aged 21 to 64 with a substance use disorder in nine counties, including Madison and Cullman, with income up to about 20 percent of the federal poverty level [413]. The state may not claim federal money for care in those facilities until its implementation plan is approved [413]. No enrollment instructions were found as of 30 December 2026. <!-- b: B0288 -->
+
 <!-- section: guide-in-brief -->
 ## What the evidence shows, in brief
 

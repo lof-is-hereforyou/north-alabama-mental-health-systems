@@ -7348,3 +7348,18 @@
   read: partial
   accessed: '2026-12-30'
   doc_type: org-page
+- n: 413
+  tier: current
+  citation: Centers for Medicare & Medicaid Services. Approval of the Alabama Substance Use Disorder Demonstration, 11-W-00460/4. 2026-12-22.
+  title: Approval of the Alabama Substance Use Disorder Demonstration, 11-W-00460/4
+  publisher: Centers for Medicare & Medicaid Services
+  published: '2026-12-22'
+  url: https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/al-sud-demo-apprvl-lttr-12212026.pdf
+  year: 2026
+  summary: Federal approval letter and terms for Alabama's Medicaid substance use disorder demonstration, effective 1 January 2027 through 31 December 2031. It allows federal Medicaid money for short-term residential and inpatient substance use treatment in institutions for mental diseases, and a pilot for uninsured adults in nine counties, including Madison and Cullman. The state may not claim federal money for care in those institutions until its implementation plan is approved.
+  role_here: support
+  cited_in: []
+  verified: true
+  read: partial
+  accessed: '2026-12-30'
+  doc_type: primary-document

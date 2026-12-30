@@ -48,7 +48,7 @@ describe('claim anchorer', () => {
 });
 
 describe('the real pack', () => {
-  it('anchors every ledger entry exactly once (1,511 of 1,511)', () => {
+  it('anchors every ledger entry exactly once (1,515 of 1,515)', () => {
     const r = realReview();
     const byId = new Map(r.blocks.map((b) => [b.id, b]));
     const ledger = yaml.load(readPack('claims-ledger.yaml')) as { id: string; block: string; status: string; quote: string; anchor_ok: boolean }[];
@@ -60,7 +60,7 @@ describe('the real pack', () => {
       if (a.ok) ok++; else failures.push(l.id);
     }
     expect(failures).toEqual([]);
-    expect(ok).toBe(1511);
-    expect(ledger).toHaveLength(1511);
+    expect(ok).toBe(1515);
+    expect(ledger).toHaveLength(1515);
   });
 });
