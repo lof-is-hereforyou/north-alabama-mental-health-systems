@@ -57,8 +57,9 @@ function DraftBanner() {
     <div className="bx-draft no-print" role="note" aria-label="Draft notice" data-testid="draft-banner">
       <div className={`mx-auto flex max-w-7xl flex-wrap items-center gap-x-4 gap-y-1 px-4 ${compact ? 'py-1 text-[13px]' : 'py-2 text-sm'}`}>
         <p className={`flex-1 min-w-[14rem] ${compact ? 'truncate' : ''}`}>
-          <strong>Draft for review.</strong>{' '}
-          {compact ? 'Not approved by Little Orange Fish; not peer reviewed.' : manifest.banner.text.replace(/^Draft for review\.\s*/, '')}
+          <strong>This report is no longer updated.</strong> See the{' '}
+          <a href="https://northalabamamentalhealthcoalition.org/systems/" className="underline font-semibold">Mental Health Systems of Care</a>{' '}
+          pages for current information.{!compact && ` ${manifest.banner.text}`}
         </p>
         <span className="flex gap-3 font-semibold shrink-0">
           {manifest.banner.links.map((l) => <Link key={l.to} to={l.to} className="underline">{l.label}</Link>)}
